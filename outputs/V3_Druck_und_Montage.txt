@@ -1,0 +1,30 @@
+V3 – Durchgehende Regalboxen mit integrierter Steckverbindung
+
+Pro Regalebene eine Kiste aus einem Vorderteil und einem Hinterteil, ohne Zwischenwand. Keine Schrauben, Klebestoffe oder separaten Verbinder erforderlich.
+
+Fertige Aussenmasse B x T x H:
+Fach 117 mm: 111 x 340 x 107 mm – Vorderteil und Hinterteil jeweils 1x.
+Drei Faecher 134 mm: 111 x 340 x 124 mm – Vorderteil und Hinterteil jeweils 3x.
+Fach 132 mm: 111 x 340 x 122 mm – Vorderteil und Hinterteil jeweils 1x.
+Insgesamt 10 grosse Druckteile fuer 5 Kisten.
+
+VERBINDUNG
+Zwei senkrechte T-Fuehrungen halten die Haelften in Zugrichtung zusammen. Nuten und Stege haben nominell 0,3 mm Spiel pro Seite. Eine integrierte Bodenlasche ueberlappt die Naht; sie bildet innen eine kleine Stufe. Die Verbindung ist bewusst nach oben zerlegbar, kein verriegelnder Schnappverschluss. Die Naht ist nicht fluessigkeitsdicht.
+
+ZUERST PASSPROBE
+V3_Passprobe_Vorn.stl und V3_Passprobe_Hinten.stl je 1x drucken. Sie bilden einen 23 mm hohen Abschnitt der echten Verbindung mit beiden Fuehrungen und der Bodenlasche ab. Gleiche Druckausrichtung und Einstellungen wie bei den grossen Teilen verwenden. Die Teile sollen mit leichtem Handdruck ineinandergleiten, nicht mit Gewalt. Ein kurzer Test prueft das Profil; bei den hohen Teilen koennen Verzug und Reibung zusaetzlich eine Rolle spielen.
+
+DRUCK
+STL einzeln importieren, auf der Bauplatte zentrieren und auf den Boden setzen. 100 Prozent Skalierung, Boden nach unten, Oeffnung nach oben. Vorderteil: 111 x 170 mm Grundflaeche. Hinterteil einschliesslich Steckstegen: 111 x 178,7 mm. Alle Teile passen einzeln auf den A1.
+Vorderteile brauchen geometrisch keine Stuetze. Hinterteile und hintere Passprobe: lokale Stuetze von der Bauplatte unter den ueberstehenden T-Stegen und der Bodenlasche vorsehen (Unterkante bei 3,3 mm). Stuetzen nach dem Druck sorgfaeltig entfernen. Die Passflaechen muessen frei von Resten sein. Nicht beide Haelften in zusammengebauter Position gemeinsam slicen.
+Als Ausgangspunkt 0,20 mm Schichthoehe und 4 Wandlinien bei 0,4-mm-Duese. Vor dem Druck die geslicten Schichten an den Steckstegen und der Bodenlasche kontrollieren. Es wurde kein fertiger Druckauftrag oder G-Code erzeugt.
+
+MONTAGE
+Ausserhalb des Regals montieren. Vorderteil auf eine ebene Flaeche stellen. Hinterteil so weit anheben, dass die unteren Enden beider T-Stege ueber den Nut-Oeffnungen liegen. Beide Stege gleichzeitig einfuehren und das Hinterteil senkrecht absenken, bis beide Boeden auf derselben Flaeche stehen. Die Bodenlasche liegt dann ueber dem vorderen Boden. Fertige Kiste in das Fach schieben.
+Zum Zerlegen Hinterteil senkrecht anheben. Beim vollstaendigen Herausnehmen einer beladenen Kiste beide Haelften unterstuetzen; die Konstruktion wurde fuer das Ziehen auf einem Regalboden entworfen, nicht als gepruefter freitragender Transportbehaelter.
+
+PRUEFUNG
+CAD-Volumina, geschlossene Koerper, Aussenmasse, kollisionsfreie Endposition, Hoehenaenderung und geschlossene STL-Netze geprueft. Kein physischer Druck-, Passungs- oder Belastungstest. Vor der Serie ein vollstaendiges Paar testen.
+
+DATEIEN
+STLs sind einzelne Druckteile. STEP zeigt nur die drei neuen Kistengroessen. Das SolidCraft-Projekt enthaelt zusaetzlich die ausgeblendete vorherige Schraubversion und die ausgeblendeten Passproben; sichtbar ist die neue Version.

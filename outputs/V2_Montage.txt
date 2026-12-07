@@ -1,0 +1,11 @@
+Regalboxen V2 – Schraubverbindung
+
+Je Fach zwei identische Boxen gleicher Hoehe hintereinander stellen, beide Griffausschnitte nach vorne. Rueckwand der vorderen Box und Vorderwand der hinteren Box liegen direkt aneinander. Die beiden Bohrungen links und rechts fluchten.
+
+Pro Paar: 2 M3x12-Schrauben, 2 M3-Muttern und 4 M3-Unterlegscheiben. Von innen durch beide Waende verschrauben, Unterlegscheiben unter Kopf und Mutter. Nur handfest anziehen. Insgesamt: 10 Schrauben, 10 Muttern, 20 Scheiben.
+
+Gesamtmass pro Paar: 111 mm breit, 338 mm tief; Hoehen 107, 124 oder 122 mm. Bohrungen 3,4 mm, Achsabstand 68 mm, Mitte 15 mm unter Oberkante.
+
+Druckanzahl: 107 mm 2x, 124 mm 6x, 122 mm 2x. STLs einzeln importieren, auf Druckbett zentrieren, nicht skalieren; Boden unten, Oeffnung oben. Zuerst ein Paar zur Passprobe. CAD und STL geometrisch geprueft; kein realer Druck- oder Belastungstest.
+
+Das SolidCraft-Modell und STEP zeigen drei Paare; das mittlere Hoehenmodell wird fuer drei Faecher verwendet. Schrauben und Muttern sind Kaufteile und im CAD nicht dargestellt.
